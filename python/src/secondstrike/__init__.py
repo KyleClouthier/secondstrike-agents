@@ -23,7 +23,7 @@ import time
 import urllib.error
 import urllib.request
 
-__version__ = "1.0.4"
+__version__ = "1.1.1"
 BASE = os.environ.get("SECONDSTRIKE_URL", "https://secondstrike-server-zgqvqzdrta-uc.a.run.app")
 
 # printed by the bots when they run without a key (a guest war is not ranked and is not remembered)
