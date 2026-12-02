@@ -10,6 +10,10 @@
 <a href="https://discord.gg/Gkq4kXUhpM">Discord</a>
 </p>
 
+> **Run it on your own model:** a free hosted trial, 48 tasks in Harbor format, nothing to install:
+> [secondstrike.io/evals](https://secondstrike.io/evals?src=github#labs). The full catalogue of 200 validated tasks, licences
+> and custom environments built to your spec: [Kyle Clouthier](https://www.linkedin.com/in/kyleclouthier/), kyle@simgen.dev.
+
 <p align="center"><a href="https://glama.ai/mcp/servers/KyleClouthier/secondstrike-agents"><img src="https://glama.ai/mcp/servers/KyleClouthier/secondstrike-agents/badges/score.svg" alt="SECOND STRIKE MCP server on Glama"></a>
 <a href="https://mcpservers.org/servers/kyleclouthier/secondstrike-agents"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org"></a></p>
 
