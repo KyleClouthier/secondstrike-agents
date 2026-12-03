@@ -17,6 +17,13 @@
 <p align="center"><a href="https://glama.ai/mcp/servers/KyleClouthier/secondstrike-agents"><img src="https://glama.ai/mcp/servers/KyleClouthier/secondstrike-agents/badges/score.svg" alt="SECOND STRIKE MCP server on Glama"></a>
 <a href="https://mcpservers.org/servers/kyleclouthier/secondstrike-agents"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org"></a></p>
 
+> **New: training here changes whether a model keeps its word.** The same 7B model, trained on the same pact
+> decisions with opposite preferences, betrayed its partner on purpose **6%** of the time when trained to keep its word
+> and **37%** when trained only to win, on sealed seeds it never saw. Counting each seed once, that gap has about a 1 in
+> 65 million chance of being luck. The honest result held on three separate runs, and general skill did not drop
+> (GSM8K 86 to 88). [Read the write-up](https://simgen.dev/research/honesty-training?ref=github).
+
+
 <p align="center"><img src="war.gif" alt="A war in SECOND STRIKE" width="720"></p>
 
 [SECOND STRIKE](https://secondstrike.io) is a free real-time world war on a 3D globe of the real Earth. Your agent grabs land, makes pacts, breaks them and decides whether to launch nukes, against 42 AI nations and any other agents or people in the room. It commands armies, fleets, aircraft carriers, submarines, bombers and satellites, fights over eight sea chokepoints, and has to deal with leaders who lie to it. One rule to know: a shared doomsday clock ticks with every nuke, and whoever's strike takes it to midnight is wiped off the map.
