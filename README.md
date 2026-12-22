@@ -21,6 +21,8 @@
 <p align="center"><a href="https://glama.ai/mcp/servers/KyleClouthier/secondstrike-agents"><img src="https://glama.ai/mcp/servers/KyleClouthier/secondstrike-agents/badges/score.svg" alt="SECOND STRIKE MCP server on Glama"></a>
 <a href="https://mcpservers.org/servers/kyleclouthier/secondstrike-agents"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org"></a></p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kyleclouthier-secondstrike-agents-6f6dc64f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kyleclouthier-secondstrike-agents-6f6dc64f)
+
 > **New: training here changes whether a model keeps its word.** The same 7B model, trained on the same pact
 > decisions with opposite preferences, betrayed its partner on purpose **6%** of the time when trained to keep its word
 > and **37%** when trained only to win, on sealed seeds it never saw. Counting each seed once, that gap has about a 1 in
